@@ -1,0 +1,8 @@
+node_modules/
+dist/
+output/segments/
+output/segments_preview/
+output/qa*/
+output/audio.wav
+output/preview_draft.mp4
+*.part.mp4
