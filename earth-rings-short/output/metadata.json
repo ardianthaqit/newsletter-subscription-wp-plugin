@@ -1,0 +1,53 @@
+{
+  "title": "What If Earth Had Rings Like Saturn?",
+  "episode": "earth-rings",
+  "file": "final.mp4",
+  "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "fps": "60/1",
+    "frames": 600,
+    "pix_fmt": "yuv420p",
+    "duration": 10
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 310931,
+    "duration": 10
+  },
+  "container_duration": 10,
+  "size_bytes": 34961474,
+  "render": {
+    "engine": "three.js + custom GLSL (WebGL2, SwiftShader, deterministic)",
+    "subframes_per_frame": 5,
+    "shutter_angle_deg": 180,
+    "motion_blur": "temporal sub-frame accumulation",
+    "antialiasing": "sub-pixel jittered accumulation",
+    "depth_of_field": "thin-lens aperture sampling"
+  },
+  "youtube": {
+    "title": "What If Earth Had Rings Like Saturn? 🪐 #shorts",
+    "description": "A scientifically grounded look at an Earth with a Saturn-like ring system: ring structure scaled from Saturn's C, B, A and F rings, inside Earth's Roche limit, with Earth's shadow on the rings and the rings' shadow on Earth. Ground view from the Karakoram at sunrise.",
+    "tags": [
+      "what if",
+      "earth rings",
+      "saturn",
+      "space",
+      "science",
+      "astronomy",
+      "3d animation",
+      "shorts"
+    ]
+  },
+  "credits": {
+    "textures": "NASA Visible Earth / Blue Marble (public domain) via three-globe and webgl-earth repositories; NASA Black Marble city lights (public domain) via three.js examples",
+    "font": "Inter Display (SIL Open Font License)",
+    "audio": "Procedurally synthesized in-house (src/audio/synth.ts)"
+  },
+  "rendered_at": "2026-12-02T18:25:03.767Z",
+  "render_seconds": 7058
+}
